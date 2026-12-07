@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    modImplementation("com.github.CicadasMixtape:mediaplayer:1.3")
+    modImplementation("com.github.CicadasMixtape:mediaplayer:1.4")
 }
 ```
 
