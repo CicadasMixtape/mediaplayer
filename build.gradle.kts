@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "cicadas.mixtape.mediaplayer"
-version = "1.1"
+version = "1.2"
 
 repositories {
     mavenCentral()
