@@ -4,14 +4,18 @@ import java.io.File
 
 object MediaPlayer {
     init {
-         javaClass.classLoader.getResourceAsStream("mediaplayer-native.dll").use {
-             val bytes = it.readAllBytes()
-             val file = File.createTempFile("mediaplayer-native", ".dll")
-             file.writeBytes(bytes)
-             System.load(file.absolutePath)
-         }
+        val test = System.getenv("TEST").toBooleanStrict()
 
-//        System.load("D:\\projects\\mediaplayer-native\\cmake-build-release\\mediaplayer_native.dll")
+        if (test) {
+            System.load("D:\\projects\\mediaplayer-native\\cmake-build-release\\mediaplayer_native.dll")
+        } else {
+            javaClass.classLoader.getResourceAsStream("mediaplayer-native.dll")?.use {
+                val bytes = it.readAllBytes()
+                val file = File.createTempFile("mediaplayer-native", ".dll")
+                file.writeBytes(bytes)
+                System.load(file.absolutePath)
+            }
+        }
     }
 
     @JvmStatic
