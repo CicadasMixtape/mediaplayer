@@ -7,8 +7,8 @@ data class MediaSession(
     val thumbnail: ByteArray,
     val status: MediaStatus,
     val repeat: MediaRepeat,
-    val endTime: Long,
-    val currentTime: Long,
+    val endTime: Long, // В миллисекундах
+    val currentTime: Long, // В миллисекундах
     val shuffle: Boolean,
 ) {
     external fun play()
