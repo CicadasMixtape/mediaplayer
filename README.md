@@ -14,4 +14,4 @@ dependencies {
 }
 ```
 
-мне лень ещё чёто обьяснять, пример [тут](src/test/kotlin/cicadas/mixtape/mediaplayer/Test.kt).
+Мне лень ещё чёто обьяснять, пример [тут](src/test/kotlin/cicadas/mixtape/mediaplayer/Test.kt).
