@@ -11,6 +11,12 @@ data class MediaSession(
     val currentTime: Long, // В миллисекундах
     val shuffle: Boolean,
 ) {
+    val displayName get() = if (track.contains(" - ")) {
+        track
+    } else {
+        "$author - $track"
+    }
+
     external fun play()
     external fun next()
     external fun previous()
